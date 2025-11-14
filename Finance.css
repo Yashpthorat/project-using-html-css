@@ -1,0 +1,101 @@
+h1{
+    text-align: center;
+    color: black;
+}
+
+body{
+    background-image: url(/Background.png);
+}
+
+.border1{
+    border: 2px ;
+    height: 400px;
+    background-color: white;
+    align-items: center;
+    
+}
+
+.p{
+    font-size: large;
+}
+.border1passage{
+    height: 300px;
+    width: 800px;
+    transform: translate(34rem,-20rem);
+    font-size:xx-large;
+}
+
+.border1passage p {
+    font-size: 22px;
+}
+
+
+
+.Top{
+    border: 10px;
+    height: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    position: sticky;
+}
+
+.project{
+    
+    
+}
+
+.founder{
+    margin-left: 40%;
+    transition: 1s;
+}
+
+.founder:hover{
+    transform: rotateX(30deg)
+
+}
+
+.Founderborder{
+    border: 2px;
+    background-color: white;
+}
+
+p{
+    color: black;
+}
+
+.Research{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Research1{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Contact{
+    
+   
+}
+
+.Indian:hover{
+    transform:scale(1.1)
+}
+
+.Forex:hover{
+    transform: scale(1.1);
+}
+
+.Crypto:hover{
+    transform: scale(1.1);
+}
+
+.Bonds:hover{
+    transform: scale(1.1);
+}
+
+.ETF:hover{
+    transform: scale(1.1);
+}
